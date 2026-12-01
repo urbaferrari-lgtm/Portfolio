@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Pandey — Full-Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Aman<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Open to Opportunities
+                </div>
+                <h1 class="hero-name">Aman Pandey</h1>
+                <p class="hero-title">Full-Stack Developer &amp; CSE Undergraduate</p>
+                <p class="hero-desc">
+                    High-performing CSE undergraduate with 9.53 CGPA, specializing in MERN Stack, Next.js, and building scalable web applications with clean architecture.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">9.53</div>
+                        <div class="stat-label">CGPA</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">6+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Tech Stacks</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">
+                        <i class="fas fa-code"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn-outline">
+                        <i class="fas fa-paper-plane"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-frame">
+                    <img src="assets/IMG_20260329_155422.jpg" alt="Aman Pandey" class="profile-img">
+                    <div class="floating-badge top-right">
+                        <i class="fas fa-laptop-code"></i>
+                        MERN Stack
+                    </div>
+                    <div class="floating-badge bottom-left">
+                        <i class="fas fa-graduation-cap"></i>
+                        9.53 CGPA
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">About Me</div>
+                <h2 class="section-title">Know Me Better</h2>
+                <p class="section-subtitle">Passionate about building modern, scalable web solutions</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <h3>Hey there! I'm Aman 👋</h3>
+                    <p>
+                        I'm a Computer Science &amp; Engineering undergraduate at Guru Gobind Singh Indraprastha University (GGSIPU), Delhi.
+                        With a CGPA of 9.53, I combine strong academic foundations with hands-on experience in building full-stack web applications.
+                    </p>
+                    <p>
+                        My expertise spans the MERN Stack, Next.js, and modern JavaScript — from architecting browser-based IDEs with AI capabilities to building research platforms and interactive web assistants.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Top Performer</h4>
+                            <p>9.53 CGPA — Top academic standing</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-code-branch"></i>
+                            <h4>Full-Stack Dev</h4>
+                            <p>MERN, Next.js, REST APIs</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-brain"></i>
+                            <h4>DSA & OOPs</h4>
+                            <p>Strong problem-solving skills</p>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-rocket"></i>
+                            <h4>AI Integration</h4>
+                            <p>Gemini API, Smart tools</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info-grid reveal">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="info-label">Location</div>
+                            <div class="info-value">Delhi, India</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <div class="info-label">Email</div>
+                            <div class="info-value">urba.ferrari@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-linkedin"></i></div>
+                        <div>
+                            <div class="info-label">LinkedIn</div>
+                            <div class="info-value">aman-pandey-2ab206320</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <div class="info-label">GitHub</div>
+                            <div class="info-value">urbaferrari-lgtm</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-university"></i></div>
+                        <div>
+                            <div class="info-label">University</div>
+                            <div class="info-value">GGSIPU, Delhi</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fas fa-gamepad"></i></div>
+                        <div>
+                            <div class="info-label">Interests</div>
+                            <div class="info-value">Esports, Football, Music, Reading</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Technical Skills</div>
+                <h2 class="section-title">My Tech Arsenal</h2>
+                <p class="section-subtitle">Technologies and tools I work with every day</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Full-Stack &amp; Web Dev</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">Vite</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Databases &amp; ORM</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Schema Design</span>
+                        <span class="skill-tag">NoSQL Data Modeling</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Core CS Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures &amp; Algorithms</span>
+                        <span class="skill-tag">OOPs</span>
+                        <span class="skill-tag">DBMS</span>
+                        <span class="skill-tag">Operating Systems</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Tools &amp; Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">npm / yarn</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="education" id="education">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Education</div>
+                <h2 class="section-title">Academic Journey</h2>
+                <p class="section-subtitle">My educational background and achievements</p>
+            </div>
+            <div class="edu-timeline">
+                <div class="edu-card reveal">
+                    <div class="edu-top">
+                        <h3>Guru Gobind Singh Indraprastha University (GGSIPU)</h3>
+                        <span class="edu-year">Expected 2028</span>
+                    </div>
+                    <p class="edu-degree">B.Tech in Computer Science &amp; Engineering — Delhi, India</p>
+                    <div class="edu-details">
+                        <div class="edu-detail">
+                            <i class="fas fa-star"></i>
+                            <span><strong>CGPA: 9.53 / 10.0</strong> — Top Academic Performer</span>
+                        </div>
+                    </div>
+                    <div class="edu-details" style="margin-top: 10px;">
+                        <div class="edu-detail">
+                            <i class="fas fa-book-open"></i>
+                            <span>DSA, OOPs, DBMS, Operating Systems, Web Engineering</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="edu-card reveal">
+                    <div class="edu-top">
+                        <h3>Senior Secondary &amp; High School (CBSE)</h3>
+                        <span class="edu-year">Completed</span>
+                    </div>
+                    <div class="edu-details">
+                        <div class="edu-detail">
+                            <i class="fas fa-award"></i>
+                            <span><strong>Class XII: 80%</strong></span>
+                        </div>
+                        <div class="edu-detail">
+                            <i class="fas fa-award"></i>
+                            <span><strong>Class X: 90%</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Portfolio</div>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Things I've built with passion and purpose</p>
+            </div>
+            <div class="projects-grid">
+                <!-- CodeMatrix -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-terminal"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/urbaferrari-lgtm" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>CodeMatrix — AI-Powered Online IDE</h3>
+                        <p>Full-stack browser-based IDE with real-time code writing, live preview, project management, and AI-driven code generation using Google Gemini API. Features Monaco Editor, automated debugging, and scalable MongoDB storage.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>Gemini API</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- JARVIS -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-robot"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/urbaferrari-lgtm/Jarvis-IronMan" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>JARVIS — Interactive AI Web Assistant</h3>
+                        <p>An interactive web assistant built with React.js &amp; Vite featuring voice/text interaction, modular components, and responsive UI transitions with dynamic state management.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Vite</span>
+                            <span>JavaScript</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Research Connect -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-flask"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/urbaferrari-lgtm" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Research Connect — Discovery Platform</h3>
+                        <p>AI-powered academic collaboration platform for paper sharing, search discovery, and academic profiles. Built with Next.js page architecture and modern component design for optimized rendering.</p>
+                        <div class="project-tech">
+                            <span>React.js</span>
+                            <span>Next.js</span>
+                            <span>JavaScript</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- E-Commerce -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/urbaferrari-lgtm" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>E-Commerce Web Application</h3>
+                        <p>Responsive e-commerce web app with dynamic product catalogs, filtering, and shopping cart features built entirely with vanilla JavaScript — no frameworks.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript (ES6)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Web Utilities -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-th-large"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/urbaferrari-lgtm" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3>Web Utilities &amp; Interactive App Suite</h3>
+                        <p>Collection of interactive web apps: Netflix UI Clone, Weather App (API), Expense Tracker (Local Storage), To-Do List, Tic-Tac-Toe, and Rock Paper Scissors. Strengthened async JS and DOM skills.</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>Fetch API</span>
+                            <span>DOM</span>
+                            <span>Local Storage</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certifications" id="certifications">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Certifications</div>
+                <h2 class="section-title">Credentials &amp; Learning</h2>
+                <p class="section-subtitle">Courses and certifications that enhanced my skills</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-icon-wrap"><i class="fas fa-certificate"></i></div>
+                    <div class="cert-info">
+                        <h4>Complete Web Development Bootcamp</h4>
+                        <p>Hitesh Choudhary (Udemy) — Full-stack training covering Modern JavaScript (ES6+), React.js, Node.js, Express.js, MongoDB, RESTful APIs, and production deployment.</p>
+                    </div>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-icon-wrap"><i class="fas fa-award"></i></div>
+                    <div class="cert-info">
+                        <h4>HTML, CSS &amp; JavaScript Web Development Certification</h4>
+                        <p>Hands-on certification focused on responsive web design, CSS layout modules (Flexbox/Grid), and frontend DOM interactivity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Get in Touch</div>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Feel free to reach out for collaborations or just a friendly hello</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <a href="mailto:urba.ferrari@gmail.com" class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value">urba.ferrari@gmail.com</div>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/aman-pandey-2ab206320/" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <div>
+                            <div class="contact-label">LinkedIn</div>
+                            <div class="contact-value">aman-pandey-2ab206320</div>
+                        </div>
+                    </a>
+                    <a href="https://github.com/urbaferrari-lgtm" target="_blank" class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <div class="contact-label">GitHub</div>
+                            <div class="contact-value">urbaferrari-lgtm</div>
+                        </div>
+                    </a>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <div class="contact-label">Location</div>
+                            <div class="contact-value">Delhi, India</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta reveal">
+                    <h3>Let's Build Something Amazing! 🚀</h3>
+                    <p>I'm currently open to internship opportunities, freelance projects, and collaborations. Let's create something great together!</p>
+                    <a href="mailto:urba.ferrari@gmail.com" class="btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send me an Email
+                    </a>
+                    <div class="social-links">
+                        <a href="https://github.com/urbaferrari-lgtm" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/aman-pandey-2ab206320/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:urba.ferrari@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 <span>Aman Pandey</span>. Crafted with ❤.</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
